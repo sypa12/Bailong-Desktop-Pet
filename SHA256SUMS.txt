@@ -1,0 +1,3 @@
+2c98cd18e2e8df8260f51a38cee64a55453ea52c3bcb6ba765fb8a68bfbd27d8  Bailong-2.0-Windows-x64.zip
+36a3794034bd81b92292615210fa4cb39c147aa36a09f91dabf3f6e77abbb1bc  Bailong-Pet-2.0.png
+f3e737fef777f223ca4dd5fe07ba485147c4819ff0fb6cb609bae77fb52555a3  NOTICE.txt
